@@ -20,6 +20,12 @@ recovery are governed by the normative
 [security invariants](security-invariants.md). Architecture changes touching
 those concerns must preserve that contract and its automated tests.
 
+Accessibility is also an application-layer and platform interoperability
+contract, not a widget-level enhancement. The normative
+[accessibility invariants](accessibility-invariants.md) govern product
+conception, semantics, navigation, responsive presentation, Android
+Accessibility, AT-SPI, privacy, and release verification.
+
 ## Message history
 
 `message_entities` contains the stable logical identity of a message.
