@@ -148,9 +148,9 @@ dart doc
 
 The generated site is written to `doc/api/` and is intentionally ignored by
 Git. Broader architectural invariants are documented in
-[`doc/architecture.md`](doc/architecture.md), with the normative authentication,
-session, authorization, and recovery contract in
-[`doc/security-invariants.md`](doc/security-invariants.md).
+[`doc/architecture.md`](doc/architecture.md), with normative contracts for
+[security](doc/security-invariants.md) and
+[accessibility](doc/accessibility-invariants.md).
 
 ## Continuous integration
 
